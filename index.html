@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow">
+  <title>CricLab — Privacy Policy (Offline Edition)</title>
+  <style>
+    :root {
+      --bg: #0b1026;
+      --surface: #151c3b;
+      --surface-alt: #0e1430;
+      --border: #263466;
+      --text: #eef3ff;
+      --muted: #b8c4e0;
+      --accent: #ccff00;
+      --cyan: #00e5ff;
+      --good: #22c55e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: linear-gradient(180deg, #070b1c 0%, var(--bg) 100%);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 24px;
+      box-shadow: 0 18px 48px rgba(0, 0, 0, 0.35);
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(34, 197, 94, 0.14);
+      border: 1px solid rgba(34, 197, 94, 0.45);
+      color: #86efac;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.75rem;
+      line-height: 1.25;
+      color: var(--accent);
+    }
+    .meta {
+      margin: 0 0 22px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    .summary-box {
+      background: var(--surface-alt);
+      border: 1px solid rgba(0, 229, 255, 0.3);
+      border-left: 4px solid var(--cyan);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin: 0 0 24px;
+    }
+    .summary-box strong {
+      color: var(--cyan);
+    }
+    h2 {
+      margin: 26px 0 10px;
+      font-size: 1.18rem;
+      color: var(--cyan);
+    }
+    p, li {
+      color: var(--text);
+      font-size: 0.97rem;
+    }
+    ul, ol {
+      padding-left: 20px;
+      margin: 8px 0 14px;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    code {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      padding: 1px 6px;
+      border-radius: 6px;
+      font-size: 0.88em;
+      color: var(--accent);
+    }
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+    .note {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-top: 16px;
+    }
+    footer {
+      margin-top: 28px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+    @media (min-width: 640px) {
+      body { padding: 40px 24px 64px; }
+      main { padding: 36px 40px; }
+      h1 { font-size: 2rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">100% On-Device · Zero Internet Permission</span>
+    <h1>CricLab Privacy Policy</h1>
+    <p class="meta">
+      Effective date: <strong>31 December 2026</strong> &nbsp;·&nbsp;
+      Edition: <strong>Google Play Free Offline Edition</strong> &nbsp;·&nbsp;
+      Package: <code>com.criclab.app</code>
+    </p>
+
+    <div class="summary-box">
+      <strong>Short version:</strong> CricLab works completely offline on your Android device. It requires no account, requests zero internet permissions, collects no personal data, shows no ads, and shares nothing with us or any third party. Your cricket videos, 2D pose measurements, player profiles, and PDF reports never leave your phone unless you explicitly choose to export or share them.
+    </div>
+
+    <h2>1. On-Device Only — No Account, No Data Collection, Zero Internet Permission</h2>
+    <p>The Google Play edition of <strong>CricLab</strong> is built as a strictly offline, on-device cricket video review application:</p>
+    <ul>
+      <li><strong>Zero network &amp; foreground-service permissions:</strong> Android's <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, and transitive WorkManager <code>FOREGROUND_SERVICE</code> permissions are explicitly stripped from the app manifest via <code>tools:node="remove"</code>. The app cannot send or receive data over the internet.</li>
+      <li><strong>No account or sign-in:</strong> CricLab never asks for an email address, phone number, password, or social login.</li>
+      <li><strong>No data collection or sharing:</strong> We do not collect, transmit, sell, or share personal information, usage analytics, advertising identifiers, location data, or crash telemetry.</li>
+      <li><strong>No ads, no trackers, no facial recognition:</strong> This release contains zero advertising SDKs, zero analytics SDKs, zero billing SDKs, and zero facial-recognition code. On-device 2D pose estimation processes body joints only locally in memory, drops facial/head keypoints from replay exports, and never logs raw pose coordinates.</li>
+      <li><strong>Pose detection library:</strong> 2D pose estimation uses Google's ML Kit, which runs on your phone. ML Kit does not send your videos, images, or pose results to Google, and its usage logging has been removed from this app.</li>
+      <li><strong>No automatic cloud backup:</strong> Android cloud backup and device-to-device data extraction are disabled in the app manifest (<code>allowBackup="false"</code>, <code>fullBackupContent="false"</code>).</li>
+    </ul>
+
+    <h2>2. Your Videos, Pose Measurements &amp; PDFs Never Leave Your Phone</h2>
+    <p>Everything you create or review in CricLab stays inside private app storage on your Android phone:</p>
+    <ul>
+      <li><strong>Choosing or recording clips:</strong> When you import an existing video, CricLab opens Android's built-in system document picker (<code>ACTION_OPEN_DOCUMENT</code>) so the app can read only the single video file you choose — it never requests broad access to your photo or video library. When you record a clip, CricLab hands off to your phone's built-in Camera app (<code>ACTION_VIDEO_CAPTURE</code>).</li>
+      <li><strong>Local analysis &amp; reports:</strong> 2D pose readings, annotated key-moment snapshots, player profiles (nickname, batting/bowling preference, age group, optional height), coaching drill logs, and generated PDF reports are stored only on your device.</li>
+      <li><strong>Strictly user-initiated export or sharing:</strong> A PDF report, 1080×1080 PNG session card, or annotated MP4 replay clip leaves CricLab <em>only</em> when you tap <strong>Export PDF</strong>, <strong>Save card</strong>, or <strong>Share</strong> and explicitly choose a save folder or destination app via Android's system document picker or share sheet (<code>FileProvider</code> / <code>ACTION_SEND</code>). Once you save or send a file to another app (such as WhatsApp, email, or your Downloads folder), that destination app's own privacy policy applies.</li>
+      <li><strong>Junior privacy defaults:</strong> For junior profiles (<code>U12</code> / <code>U15</code>), exported Share Cards and PDFs default to an anonymous label (<em>Junior Cricketer</em> / <em>Junior Player</em>), and PDF export includes a toggle to omit video photos before sharing.</li>
+    </ul>
+
+    <h2>3. How to Delete Your Data</h2>
+    <p>Because all CricLab data lives strictly on your phone, you have direct, immediate control to delete it at any time:</p>
+    <ol>
+      <li><strong>Delete an individual report:</strong> Open the <strong>Reports</strong> tab, open the report you want to remove, tap <strong>Delete</strong>, and confirm. This deletes the local PDF and its report metadata files from app storage.</li>
+      <li><strong>Delete a player profile:</strong> Open the <strong>Profile</strong> tab, select the player profile, tap <strong>Delete profile</strong>, and confirm. This removes the profile and its local drill history from your device.</li>
+      <li><strong>Clear all CricLab data at once:</strong> Open Android <strong>Settings → Apps → CricLab → Storage &amp; cache → Clear storage</strong>.</li>
+      <li><strong>Uninstall the app:</strong> Uninstalling CricLab permanently deletes all app-private profiles, cached clips, and saved reports from your phone.</li>
+    </ol>
+    <p class="note">
+      <strong>Note on exported copies:</strong> Files you previously saved outside the app (for example, PDFs or PNG cards exported to your phone's <em>Downloads</em> folder or shared with a coach) remain wherever you saved or sent them until you delete them there.
+    </p>
+
+    <h2>4. Children &amp; Junior Cricketers (All Ages)</h2>
+    <p>CricLab is designed to be safe for cricketers of all ages, including junior <code>U12</code> and <code>U15</code> players:</p>
+    <ul>
+      <li>The app works completely offline with zero internet permissions, zero ads, zero external affiliate or shopping links, zero in-app purchases, and zero accounts.</li>
+      <li>We do not knowingly or unknowingly collect any personal information from children or adults because the app has no network access or data collection mechanism.</li>
+      <li>Coaching cues and 2D pose estimates are educational practice aids — they are not a coach replacement and not medical advice. Junior cricketers should practise in a clear space and review technique changes with a parent, guardian, or qualified coach.</li>
+    </ul>
+
+    <h2>5. Changes to This Policy</h2>
+    <p>If a future version of CricLab introduces any optional online feature, this Privacy Policy and the Google Play Data Safety section will be updated before that version is released, with a new effective date shown at the top of this page.</p>
+
+    <h2>6. Contact &amp; Developer Details</h2>
+    <p>If you have any questions about privacy, youth safety, or CricLab, please contact the developer:</p>
+    <ul>
+      <li><strong>Developer:</strong> CricLab</li>
+      <li><strong>Contact Email:</strong> <a href="mailto:criclab.support@gmail.com">criclab.support@gmail.com</a></li>
+      <li><strong>App &amp; Package ID:</strong> CricLab (<code>com.criclab.app</code>)</li>
+    </ul>
+
+    <footer>
+      CricLab · Free Offline Edition · On-device 2D cricket video review · No internet access · No data collected or shared.
+    </footer>
+  </main>
+</body>
+</html>
